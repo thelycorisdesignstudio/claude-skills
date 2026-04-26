@@ -1,12 +1,54 @@
-# SkillsforClaude - A Lycoris Labs Product
+# SkillsforClaude — A Lycoris Labs Product
 # https://skillsforclaude.com
 
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /assets/
+Disallow: /*.js$
+Disallow: /*.css$
 
 # Sitemaps
 Sitemap: https://skillsforclaude.com/sitemap.xml
 
-# Crawl-delay (be respectful to crawlers)
+# Crawl-delay (be respectful)
 Crawl-delay: 1
+
+# Googlebot — no crawl-delay needed, Google ignores it
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+# Bingbot
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Crawl-delay: 2
+
+# AI crawlers — allow indexing for GEO
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: CCBot
+Allow: /

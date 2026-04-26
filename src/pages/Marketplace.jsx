@@ -24,10 +24,21 @@ export default function Marketplace({ showToast }) {
   const seoDesc = categoryId
     ? `Browse expert ${CATEGORIES.find(c => c.id === categoryId)?.name || ''} SKILL.md files for Claude AI. Download free, MIT-licensed skills.`
     : `Browse all ${SKILLS.length}+ expert SKILL.md files for Claude AI. Filter by category, search by keyword. Free and open source.`;
+  const seoJsonLd = categoryId ? {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${CATEGORIES.find(c => c.id === categoryId)?.name || 'Browse'} Skills for Claude AI`,
+    description: seoDesc,
+    url: `https://skillsforclaude.com/browse/${categoryId}`,
+    isPartOf: { '@type': 'WebSite', name: 'SkillsforClaude', url: 'https://skillsforclaude.com' },
+    provider: { '@type': 'Organization', name: 'Lycoris Labs' },
+  } : null;
+
   useSEO({
     title: seoTitle,
     description: seoDesc,
     path: categoryId ? `/browse/${categoryId}` : '/browse',
+    jsonLd: seoJsonLd,
   });
 
   useEffect(() => {

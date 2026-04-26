@@ -1,9 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 40">
+  <defs>
+    <linearGradient id="vfGrad" x1="100%" y1="50%" x2="0%" y2="50%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#febc77"/>
+      <stop offset="19.6%" stop-color="#edbb8b"/>
+      <stop offset="39.2%" stop-color="#daba9f"/>
+      <stop offset="58.8%" stop-color="#c4b9b2"/>
+      <stop offset="78.39%" stop-color="#acb8c4"/>
+      <stop offset="97.99%" stop-color="#8db7d7"/>
+    </linearGradient>
+    <linearGradient id="vfText" x1="142" y1="27" x2="200" y2="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#febc77"/>
+      <stop offset="40%" stop-color="#daba9f"/>
+      <stop offset="100%" stop-color="#8db7d7"/>
+    </linearGradient>
+  </defs>
   <!-- Logo mark -->
-  <rect width="32" height="32" rx="7" y="4" fill="#2563eb"/>
+  <rect width="32" height="32" rx="7" y="4" fill="url(#vfGrad)"/>
   <text x="16" y="25" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11.5" fill="#ffffff" letter-spacing="-0.3">SfC</text>
-  <rect x="6" y="28" width="20" height="2" rx="1" fill="rgba(255,255,255,0.3)"/>
+  <rect x="6" y="28" width="20" height="2" rx="1" fill="rgba(255,255,255,0.35)"/>
   <!-- Wordmark -->
   <text x="42" y="27" font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="20" fill="#111827" letter-spacing="-0.5">Skillsfor</text>
-  <text x="142" y="27" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="20" fill="#2563eb" letter-spacing="-0.5">Claude</text>
+  <text x="142" y="27" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="20" fill="url(#vfText)" letter-spacing="-0.5">Claude</text>
 </svg>

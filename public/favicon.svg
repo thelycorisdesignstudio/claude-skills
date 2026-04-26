@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#2563eb"/>
+  <defs>
+    <linearGradient id="vfGrad" x1="100%" y1="50%" x2="0%" y2="50%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#febc77"/>
+      <stop offset="19.6%" stop-color="#edbb8b"/>
+      <stop offset="39.2%" stop-color="#daba9f"/>
+      <stop offset="58.8%" stop-color="#c4b9b2"/>
+      <stop offset="78.39%" stop-color="#acb8c4"/>
+      <stop offset="97.99%" stop-color="#8db7d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#vfGrad)"/>
   <text x="16" y="21" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11.5" fill="#ffffff" letter-spacing="-0.3">SfC</text>
-  <rect x="6" y="24" width="20" height="2" rx="1" fill="rgba(255,255,255,0.3)"/>
+  <rect x="6" y="24" width="20" height="2" rx="1" fill="rgba(255,255,255,0.35)"/>
 </svg>

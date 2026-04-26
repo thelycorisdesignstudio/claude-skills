@@ -169,6 +169,25 @@ export default function GuideDetail() {
     description: guide ? `${guide.subtitle} — ${guide.difficulty} level, ${guide.readTime} read.` : 'The requested guide could not be found.',
     path: `/guides/${slug}`,
     type: 'article',
+    article: guide ? {
+      author: 'Lycoris Labs',
+      section: guide.category,
+      tags: ['Claude AI', 'SKILL.md', guide.category, guide.difficulty],
+    } : null,
+    jsonLd: guide ? {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: guide.title,
+      description: guide.subtitle,
+      author: { '@type': 'Organization', name: 'Lycoris Labs' },
+      publisher: { '@type': 'Organization', name: 'Lycoris Labs', url: 'https://skillsforclaude.com' },
+      url: `https://skillsforclaude.com/guides/${slug}`,
+      inLanguage: 'en',
+      isAccessibleForFree: true,
+      proficiencyLevel: guide.difficulty,
+      timeRequired: guide.readTime.replace(' read', ''),
+      about: { '@type': 'Thing', name: 'Claude AI Skills' },
+    } : null,
   });
 
   useEffect(() => {

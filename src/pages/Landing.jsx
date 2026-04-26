@@ -59,6 +59,15 @@ export default function Landing() {
 
   return (
     <div className="landing-page">
+      {/* ── VISIONFUND ANIMATED GRADIENT BACKGROUND ──────── */}
+      <div className="vf-gradient-bg" aria-hidden="true">
+        <div className="vf-gradient-blob vf-blob-1" />
+        <div className="vf-gradient-blob vf-blob-2" />
+        <div className="vf-gradient-blob vf-blob-3" />
+        <div className="vf-gradient-blob vf-blob-4" />
+        <div className="vf-gradient-blob vf-blob-5" />
+      </div>
+
       {/* ── NAV ──────────────────────────────────────────── */}
       <nav aria-label="Main navigation">
         <Link to="/" className="nav-logo">
@@ -93,8 +102,12 @@ export default function Landing() {
             Open-source skill catalog for Claude &middot; by Lycoris Labs
           </div>
           <h1 className="hero-title">
-            Give Claude<br />
-            <strong>real expertise.</strong>
+            <span className="hero-title-line">
+              <span className="hero-title-line-inner">Give Claude</span>
+            </span>
+            <span className="hero-title-line">
+              <span className="hero-title-line-inner"><strong>real expertise.</strong></span>
+            </span>
           </h1>
           <p className="hero-sub">
             Drop-in SKILL.md files that turn Claude into a domain specialist — from
@@ -154,6 +167,8 @@ export default function Landing() {
           })}
         </div>
       </section>
+
+      <div className="vf-gradient-bar" style={{ margin: '0 auto', maxWidth: '1200px' }} />
 
       {/* ── LIVE PREVIEW ─────────────────────────────────── */}
       <section id="preview" className="preview-section">
@@ -680,6 +695,8 @@ export default function Landing() {
           </div>
         </div>
       </section>
+
+      <div className="vf-gradient-bar" style={{ margin: '0 auto', maxWidth: '1200px' }} />
 
       {/* ── CTA ──────────────────────────────────────────── */}
       <section className="cta-section">
