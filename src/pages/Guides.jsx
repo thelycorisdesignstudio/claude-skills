@@ -40,7 +40,9 @@ export default function Guides() {
           <li><Link to="/">Home</Link></li>
           <li><Link to="/browse">Browse</Link></li>
           <li><a className="active-link" aria-current="page">Guides</a></li>
-          <li><Link to="/shortcuts">Shortcuts</Link></li>
+          <li><Link to="/stacks">Stacks</Link></li>
+          <li><Link to="/anti-patterns">Anti-Patterns</Link></li>
+          <li><Link to="/search">Find Skill</Link></li>
         </ul>
         <Link to="/browse" className="nav-cta">
           Browse skills &rarr;

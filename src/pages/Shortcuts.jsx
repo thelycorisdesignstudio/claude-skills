@@ -70,6 +70,8 @@ export default function Shortcuts() {
           <li><Link to="/">Home</Link></li>
           <li><Link to="/browse">Browse</Link></li>
           <li><Link to="/guides">Guides</Link></li>
+          <li><Link to="/stacks">Stacks</Link></li>
+          <li><Link to="/anti-patterns">Anti-Patterns</Link></li>
           <li><a className="active-link" aria-current="page">Shortcuts</a></li>
         </ul>
         <Link to="/browse" className="nav-cta">

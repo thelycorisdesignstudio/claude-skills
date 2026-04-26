@@ -5,6 +5,9 @@ import Marketplace from './pages/Marketplace';
 import Guides from './pages/Guides';
 import GuideDetail from './pages/GuideDetail';
 import Shortcuts from './pages/Shortcuts';
+import Stacks from './pages/Stacks';
+import AntiPatterns from './pages/AntiPatterns';
+import Search from './pages/Search';
 import NotFound from './pages/NotFound';
 import Toast from './components/Toast';
 
@@ -44,6 +47,9 @@ export default function App() {
         <Route path="/guides" element={<Guides />} />
         <Route path="/guides/:slug" element={<GuideDetail />} />
         <Route path="/shortcuts" element={<Shortcuts />} />
+        <Route path="/stacks" element={<Stacks showToast={showToast} />} />
+        <Route path="/anti-patterns" element={<AntiPatterns showToast={showToast} />} />
+        <Route path="/search" element={<Search showToast={showToast} />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Toast show={toast.show} msg={toast.msg} />

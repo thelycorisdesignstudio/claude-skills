@@ -77,10 +77,10 @@ export default function Landing() {
         <ul className="nav-links">
           <li><a href="#preview" onClick={(e) => { e.preventDefault(); scrollTo('preview'); }}>Preview</a></li>
           <li><a href="#categories" onClick={(e) => { e.preventDefault(); scrollTo('categories'); }}>Categories</a></li>
-          <li><a href="#how-it-works" onClick={(e) => { e.preventDefault(); scrollTo('how-it-works'); }}>How it works</a></li>
           <li><Link to="/guides">Guides</Link></li>
-          <li><Link to="/shortcuts">Shortcuts</Link></li>
-          <li><a href="#faq" onClick={(e) => { e.preventDefault(); scrollTo('faq'); }}>FAQ</a></li>
+          <li><Link to="/stacks">Stacks</Link></li>
+          <li><Link to="/anti-patterns">Anti-Patterns</Link></li>
+          <li><Link to="/search">Find Skill</Link></li>
         </ul>
         <Link to="/browse" className="nav-cta">
           Browse skills &rarr;

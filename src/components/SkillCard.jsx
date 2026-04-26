@@ -1,5 +1,6 @@
 import { CATEGORIES } from '../data/skills';
 import { formatNum, downloadSkillFile, getSkillStats } from '../data/helpers';
+import SkillDNA from './SkillDNA';
 
 export default function SkillCard({ skill, onClick, showToast }) {
   const cat = CATEGORIES.find((c) => c.id === skill.category);
@@ -36,7 +37,10 @@ export default function SkillCard({ skill, onClick, showToast }) {
         <div className="skill-icon" style={{ background: accent.bg, color: accent.color }}>
           {accent.icon}
         </div>
-        {badge}
+        <div className="skill-head-right">
+          {badge}
+          <SkillDNA skill={skill} compact />
+        </div>
       </div>
       <div className="skill-name">{skill.name}</div>
       <div className="skill-desc">{skill.description}</div>
