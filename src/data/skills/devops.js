@@ -95,7 +95,7 @@ Before starting, check:
 5. **Manage data persistence.** Use named volumes for databases (pgdata, mongodata) so data survives container restarts. Provide seed scripts in /docker-entrypoint-initdb.d/ for initial schema and data. Document how to reset data with docker compose down -v.
 6. **Use custom networks for service isolation.** Define separate networks (frontend, backend) to control which services can communicate. The API can reach the database on the backend network, but the frontend proxy cannot access the database directly.
 7. **Configure resource limits for local development.** Set mem_limit and cpus to prevent a runaway service from consuming all host resources. A leaking test database should not freeze the developer's laptop.
-8. **Provide a .env.example template.** Document all required environment variables with example values. Copy to .env for local use. Never commit .env to version control. Compose interpolates ${VAR} from the .env file automatically.
+8. **Provide a .env.example template.** Document all required environment variables with example values. Copy to .env for local use. Never commit .env to version control. Compose interpolates \${VAR} from the .env file automatically.
 9. **Add a Makefile or task runner for common commands.** Wrap docker compose commands in make targets: make up, make down, make logs, make reset-db. This provides discoverability for new developers and abstracts complex multi-step commands.
 10. **Pin service image versions.** Use postgres:16.2-alpine instead of postgres:latest in compose files. Pinned versions prevent unexpected behavior when a new upstream version introduces breaking changes.
 
@@ -365,7 +365,7 @@ Create a CI workflow with path filters: frontend tests run only on src/frontend/
 Use matrix strategy for Node 18, 20, and 22 on ubuntu-latest. Run lint, typecheck, and test in parallel jobs. On tag push matching v*, build and publish to npm using the NPM_TOKEN secret from a release environment. Generate release notes automatically with the github-changelog-generator action.
 
 ## Advanced Techniques
-- **Concurrency groups with cancel-in-progress** -- Use concurrency: { group: ci-\\$\\{\\{ github.ref \\}\\}, cancel-in-progress: true } to cancel stale PR runs when new commits are pushed, saving runner minutes
+- **Concurrency groups with cancel-in-progress** -- Use concurrency: { group: ci-\${{ github.ref }}, cancel-in-progress: true } to cancel stale PR runs when new commits are pushed, saving runner minutes
 - **Workflow dispatch for manual triggers** -- Add workflow_dispatch with input parameters for ad-hoc actions like manual deploys to specific environments or database migrations
 - **Artifacts for cross-job sharing** -- Use actions/upload-artifact and download-artifact to pass build outputs between jobs without rebuilding
 - **Self-hosted runners** -- Use self-hosted runners for jobs that need access to private networks, specialized hardware, or faster build times than GitHub-hosted runners provide
@@ -2941,7 +2941,7 @@ Environment provisioning pipeline with IaC modules, variable files per environme
 
 ### Example 1: PR Preview Environments
 **Prompt:** "Set up automatic preview environments that spin up for every PR in our monorepo"
-Configure a CI/CD pipeline that triggers on PR creation: provision a Kubernetes namespace per PR using Helm with PR-specific values (namespace: pr-${PR_NUMBER}, domain: pr-${PR_NUMBER}.preview.example.com). Deploy all services with reduced replicas. Seed the database from a template snapshot. Post the preview URL as a PR comment. On PR merge or close, delete the namespace and all associated resources. Set a 7-day TTL for stale PRs.
+Configure a CI/CD pipeline that triggers on PR creation: provision a Kubernetes namespace per PR using Helm with PR-specific values (namespace: pr-\${PR_NUMBER}, domain: pr-\${PR_NUMBER}.preview.example.com). Deploy all services with reduced replicas. Seed the database from a template snapshot. Post the preview URL as a PR comment. On PR merge or close, delete the namespace and all associated resources. Set a 7-day TTL for stale PRs.
 
 ### Example 2: Production-Like Staging
 **Prompt:** "Our staging environment keeps drifting from production, help us maintain parity"
