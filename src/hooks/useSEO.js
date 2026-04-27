@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const BASE_URL = 'https://skillsforclaude.com';
+const BASE_URL = 'https://skillsforclaude.thelycoris.com';
 const SITE_NAME = 'SkillsforClaude';
 
 export default function useSEO({ title, description, path = '/', type = 'website', jsonLd = null, article = null }) {

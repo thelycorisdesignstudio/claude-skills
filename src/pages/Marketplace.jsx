@@ -29,8 +29,8 @@ export default function Marketplace({ showToast }) {
     '@type': 'CollectionPage',
     name: `${CATEGORIES.find(c => c.id === categoryId)?.name || 'Browse'} Skills for Claude AI`,
     description: seoDesc,
-    url: `https://skillsforclaude.com/browse/${categoryId}`,
-    isPartOf: { '@type': 'WebSite', name: 'SkillsforClaude', url: 'https://skillsforclaude.com' },
+    url: `https://skillsforclaude.thelycoris.com/browse/${categoryId}`,
+    isPartOf: { '@type': 'WebSite', name: 'SkillsforClaude', url: 'https://skillsforclaude.thelycoris.com' },
     provider: { '@type': 'Organization', name: 'Lycoris Labs' },
   } : null;
 

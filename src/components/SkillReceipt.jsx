@@ -61,7 +61,7 @@ export default function SkillReceipt({ skill, onClose }) {
 
     ctx.fillStyle = '#a09e99';
     ctx.font = '11px system-ui';
-    ctx.fillText(`Powered by ${skill.name} · skillsforclaude.com`, 32, h - 40);
+    ctx.fillText(`Powered by ${skill.name} · skillsforclaude.thelycoris.com`, 32, h - 40);
 
     const date = new Date().toLocaleDateString('en', { month: 'short', day: 'numeric', year: 'numeric' });
     ctx.fillText(date, 32, h - 20);

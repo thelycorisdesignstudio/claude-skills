@@ -1,5 +1,5 @@
 # SkillsforClaude — A Lycoris Labs Product
-# https://skillsforclaude.com
+# https://skillsforclaude.thelycoris.com
 
 User-agent: *
 Allow: /
@@ -9,7 +9,7 @@ Disallow: /*.js$
 Disallow: /*.css$
 
 # Sitemaps
-Sitemap: https://skillsforclaude.com/sitemap.xml
+Sitemap: https://skillsforclaude.thelycoris.com/sitemap.xml
 
 # Crawl-delay (be respectful)
 Crawl-delay: 1

@@ -15,7 +15,7 @@ Browse. Copy. Done.
 [![Categories](https://img.shields.io/badge/Categories-13-2563eb)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)]()
 
-[Live Site](https://skillsforclaude.com) | [Browse Skills](https://skillsforclaude.com/browse) | [Guides](https://skillsforclaude.com/guides)
+[Live Site](https://skillsforclaude.thelycoris.com) | [Browse Skills](https://skillsforclaude.thelycoris.com/browse) | [Guides](https://skillsforclaude.thelycoris.com/guides)
 
 ---
 
@@ -71,7 +71,7 @@ Plus **8 in-depth guides** and **43 keyboard shortcuts** for Claude Code power u
 
 ### Option 1: Browse and Copy (Fastest)
 
-1. Visit [skillsforclaude.com](https://skillsforclaude.com)
+1. Visit [skillsforclaude.thelycoris.com](https://skillsforclaude.thelycoris.com)
 2. Find a skill you need
 3. Click **Copy** or **Download**
 4. Place it in `~/.claude/skills/your-skill-name/SKILL.md`
