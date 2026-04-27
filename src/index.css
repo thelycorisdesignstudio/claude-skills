@@ -2852,6 +2852,57 @@ html { scrollbar-width: thin; scrollbar-color: rgba(254,188,119,0.25) transparen
 }
 .search-ex-icon { color: var(--text-muted); flex-shrink: 0; margin-top: 1px; }
 
+/* ── GITHUB STAR ELEMENTS ── */
+.nav-right-group { display: flex; align-items: center; gap: 10px; }
+.nav-github {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
+  border: 1px solid var(--border); border-radius: 20px; font-size: 12px;
+  font-weight: 600; color: var(--text-secondary); text-decoration: none;
+  transition: all .2s var(--vf-ease); background: var(--surface);
+}
+.nav-github:hover {
+  border-color: var(--vf-gold); color: var(--text-primary);
+  background: rgba(254, 188, 119, 0.06);
+}
+.nav-github svg { flex-shrink: 0; }
+
+.github-section { padding: 3rem 2rem; }
+.github-card {
+  max-width: 740px; margin: 0 auto; padding: 28px 32px;
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  background: var(--surface); position: relative; overflow: hidden;
+}
+.github-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--vf-gradient);
+}
+.github-card-content {
+  display: flex; align-items: flex-start; gap: 16px; margin-bottom: 16px;
+}
+.github-icon-wrap {
+  width: 48px; height: 48px; border-radius: 12px; background: var(--gray-50);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  color: var(--text-primary);
+}
+.github-card-title { font-size: 17px; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+.github-card-desc { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+.github-card-actions {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+}
+.github-star-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 22px;
+  background: var(--vf-warm-dark); color: #fff; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 600; text-decoration: none; transition: all .2s;
+}
+.github-star-btn:hover { background: var(--vf-gold); color: var(--vf-warm-dark); }
+.github-star-btn svg { color: var(--vf-gold); }
+.github-star-btn:hover svg { color: var(--vf-warm-dark); }
+.github-repo-link {
+  font-size: 13px; color: var(--text-muted); text-decoration: none;
+  font-family: 'JetBrains Mono', monospace; transition: color .2s;
+}
+.github-repo-link:hover { color: var(--text-primary); }
+
 /* ── RESPONSIVE FOR NEW FEATURES ── */
 @media (max-width: 768px) {
   .stacks-grid { grid-template-columns: 1fr; }
